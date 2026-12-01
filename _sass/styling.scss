@@ -39,6 +39,13 @@ p.void, p.chaos {
   padding: 2%;
   border: 1px solid #002266;
   border-radius: 15px;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 1px,
+    rgb(255 255 255 / 10%) 1px,
+    rgb(255 255 255 / 10%) 2px
+  );
   }
 
 p.void {/*Void*/
@@ -163,11 +170,17 @@ li {
 
 /*Code block*/ 
 pre {
-  border-left: 3px solid #697185 ;
-  padding-left: 2%;
-  padding-top: 2%;
-  padding-bottom: 2%;
-  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.3), transparent);
+  border-width: 1px 1px 1px 4px;
+  border-style: solid;
+  border-color: #b8d5d9;
+  padding: 2%;
+  background: linear-gradient(to top, rgba(10, 10, 10, 0.3), rgba(10, 10, 10, 0.2)), repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 1px,
+    rgb(255 255 255 / 20%) 1px,
+    rgb(255 255 255 / 20%) 2px
+  );
   overflow-x: auto;
   } 
   
@@ -181,11 +194,21 @@ code {
   }
 
 .comment {
-  color: #697185;
+  color: #9eafd9;
   text-shadow: none;
   }
   
 .message {
-  color: #697185;
+  color: #4f5a75;
   text-shadow: none;
   }
+
+.config-file {
+  font-weight: 500;
+  border-top: 1px dashed #b8d5d9;
+  border-bottom: 1px dashed #b8d5d9;
+  padding-top: 1%;
+  padding-bottom: 2%;
+  color: #e8f8ff;
+  text-shadow: none;
+} 
